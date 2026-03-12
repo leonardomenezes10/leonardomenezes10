@@ -3,11 +3,11 @@
 - 🧑‍🎓 Graduando em Relações Internacionais (UNESP - FCHS).
 - 🔬 Membro pesquisador do LANTRI (Laboratório de Novas Tecnologias de Pesquisa em Relações Internacionais).
 - 🇧🇷 🤝 🇨🇳 Atualmente pesquisando sobre os impactos da aproximação diplomática sino-brasileira na formação estratégica de governança brasileira sobre Inteligência Artificial
-# ────────────────────────────────────────────
+# ──────────────────────────────────────────
 # Ferramentas e Tecnologias
 - Esse perfil é onde será levantado todos os meus projetos e iniciativas feitos em minhas pesquisas e também em participação com o Grupo Lantri
 - Python é a linguagem mais utilizada
-# ────────────────────────────────────────────
+# ──────────────────────────────────────────
 # Curiosidades
 - ✒️ Proefiiciente em Inglês
 - 📖Estudante de Mandarim no Instituto Confúcio, com interesse na língua e na cultura chinesa
