@@ -1,4 +1,4 @@
-## Hi there 👋
+## Olá 👋
 - 👋 Olá! Me chamo Leonardo Menezes Ferreira
 - 🧑‍🎓 Graduando em Relações Internacionais (UNESP - FCHS).
 - 🔬 Membro pesquisador do LANTRI (Laboratório de Novas Tecnologias de Pesquisa em Relações Internacionais).
